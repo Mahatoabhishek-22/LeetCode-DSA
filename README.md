@@ -11,6 +11,7 @@ My Java DSA and LeetCode Practice
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Mahatoabhishek-22/LeetCode-DSA/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Mahatoabhishek-22/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -23,4 +24,12 @@ My Java DSA and LeetCode Practice
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Mahatoabhishek-22/LeetCode-DSA/tree/master/0002-add-two-numbers) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Mahatoabhishek-22/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Mahatoabhishek-22/LeetCode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
